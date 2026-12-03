@@ -1,0 +1,2 @@
+# New-fetch-
+JavaScript class
